@@ -1,4 +1,4 @@
-docxtpl
+docform>=1.1.0
 numpy
 pandas
 python-levenshtein
